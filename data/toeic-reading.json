@@ -1,0 +1,184 @@
+[
+  {
+    "id": "p5-001",
+    "part": "part5",
+    "question": "The purchasing team will _____ the supplier once the revised contract is approved.",
+    "options": {
+      "A": "notify",
+      "B": "notifying",
+      "C": "notification",
+      "D": "notified"
+    },
+    "correctAnswer": "A",
+    "explanation": "After the modal verb \"will,\" the sentence needs the base form of the verb. \"Notify\" is the only grammatically correct choice."
+  },
+  {
+    "id": "p5-002",
+    "part": "part5",
+    "question": "Customers are asked to submit warranty claims within thirty days _____ purchase.",
+    "options": {
+      "A": "from",
+      "B": "for",
+      "C": "of",
+      "D": "by"
+    },
+    "correctAnswer": "C",
+    "explanation": "The standard expression is \"within thirty days of purchase,\" so \"of\" fits both the grammar and the meaning."
+  },
+  {
+    "id": "p5-003",
+    "part": "part5",
+    "question": "Ms. Almeida presented the quarterly figures so _____ that even new interns could follow the trend.",
+    "options": {
+      "A": "clear",
+      "B": "clearly",
+      "C": "clearer",
+      "D": "clearness"
+    },
+    "correctAnswer": "B",
+    "explanation": "The adverb \"clearly\" modifies the verb \"presented.\" The sentence describes how she presented the figures."
+  },
+  {
+    "id": "p5-004",
+    "part": "part5",
+    "question": "The sales director praised the regional managers for their _____ response to shifting market conditions.",
+    "options": {
+      "A": "adapt",
+      "B": "adaptable",
+      "C": "adaptation",
+      "D": "adapted"
+    },
+    "correctAnswer": "C",
+    "explanation": "The phrase \"for their ___ response\" needs a noun describing the act of adjusting. \"Adaptation\" is the correct noun form."
+  },
+  {
+    "id": "p6-001",
+    "part": "part6",
+    "groupId": "p6-move-001",
+    "question": "Which word best completes blank [1] in the notice?",
+    "options": {
+      "A": "remove",
+      "B": "removed",
+      "C": "removal",
+      "D": "removes"
+    },
+    "correctAnswer": "A",
+    "explanation": "After the verb \"please,\" the sentence needs the base verb form. \"Remove\" is the natural instruction in the notice.",
+    "passage": {
+      "title": "Office Relocation Notice",
+      "body": "Dear Employees,\n\nAs part of our move to Harbor Tower, the facilities team will transfer all desktop equipment on Friday evening. To avoid delays, please [1] any personal items from your workstation before 5:00 p.m. Access cards for the new office will be available at the temporary help desk in the lobby on Monday morning.\n\nThank you for your cooperation,\nFacilities Department"
+    }
+  },
+  {
+    "id": "p6-002",
+    "part": "part6",
+    "groupId": "p6-move-001",
+    "question": "Which word best completes blank [2] in the notice?",
+    "options": {
+      "A": "available",
+      "B": "availability",
+      "C": "availably",
+      "D": "avail"
+    },
+    "correctAnswer": "A",
+    "explanation": "The sentence needs an adjective after \"will be.\" \"Available\" correctly describes the access cards.",
+    "passage": {
+      "title": "Office Relocation Notice",
+      "body": "Dear Employees,\n\nAs part of our move to Harbor Tower, the facilities team will transfer all desktop equipment on Friday evening. To avoid delays, please remove any personal items from your workstation before 5:00 p.m. Access cards for the new office will be [2] at the temporary help desk in the lobby on Monday morning.\n\nThank you for your cooperation,\nFacilities Department"
+    }
+  },
+  {
+    "id": "p6-003",
+    "part": "part6",
+    "groupId": "p6-workshop-001",
+    "question": "Which word best completes blank [1] in the announcement?",
+    "options": {
+      "A": "attend",
+      "B": "attendance",
+      "C": "attended",
+      "D": "attending"
+    },
+    "correctAnswer": "B",
+    "explanation": "The phrase \"confirm your ___\" requires a noun. \"Attendance\" is the correct noun choice.",
+    "passage": {
+      "title": "Training Workshop Announcement",
+      "body": "All customer service representatives are invited to next Thursday's workshop on handling priority accounts. Because seating is limited, please confirm your [1] by replying to this message no later than Tuesday afternoon. A follow-up email with the meeting room number will be sent to all registered participants.\n\nHuman Resources"
+    }
+  },
+  {
+    "id": "p7-001",
+    "part": "part7",
+    "groupId": "p7-bookstore-001",
+    "question": "Why is the notice being sent?",
+    "options": {
+      "A": "To announce a temporary schedule change",
+      "B": "To request volunteers for a local event",
+      "C": "To advertise a discount for new customers",
+      "D": "To explain how to return online orders"
+    },
+    "correctAnswer": "A",
+    "explanation": "The notice explains that the bookstore will open later than usual on Saturday because of maintenance work.",
+    "passage": {
+      "title": "Notice to Customers",
+      "subtitle": "Maple Street Bookstore",
+      "body": "Dear Customers,\n\nPlease note that Maple Street Bookstore will open at 11:00 a.m. this Saturday, April 20, instead of our usual 9:00 a.m. start time. Our payment system is being upgraded early that morning, and staff members will need additional time to test the new equipment before serving customers.\n\nAny online orders scheduled for store pickup on Saturday will still be available after opening. We appreciate your patience and look forward to welcoming you later that day.\n\nSincerely,\nRina Patel\nStore Manager"
+    }
+  },
+  {
+    "id": "p7-002",
+    "part": "part7",
+    "groupId": "p7-bookstore-001",
+    "question": "What is indicated about online orders?",
+    "options": {
+      "A": "They will be delivered free of charge",
+      "B": "They can be picked up after the store opens",
+      "C": "They must be collected on Friday instead",
+      "D": "They are delayed until the following week"
+    },
+    "correctAnswer": "B",
+    "explanation": "The notice states that online orders scheduled for store pickup will still be available after the bookstore opens.",
+    "passage": {
+      "title": "Notice to Customers",
+      "subtitle": "Maple Street Bookstore",
+      "body": "Dear Customers,\n\nPlease note that Maple Street Bookstore will open at 11:00 a.m. this Saturday, April 20, instead of our usual 9:00 a.m. start time. Our payment system is being upgraded early that morning, and staff members will need additional time to test the new equipment before serving customers.\n\nAny online orders scheduled for store pickup on Saturday will still be available after opening. We appreciate your patience and look forward to welcoming you later that day.\n\nSincerely,\nRina Patel\nStore Manager"
+    }
+  },
+  {
+    "id": "p7-003",
+    "part": "part7",
+    "groupId": "p7-launch-001",
+    "question": "What is most likely true about the webinar?",
+    "options": {
+      "A": "It is only open to managers",
+      "B": "It will focus on a new product line",
+      "C": "It has been postponed until next month",
+      "D": "It requires participants to travel"
+    },
+    "correctAnswer": "B",
+    "explanation": "The email invites sales staff to a webinar introducing the new EcoSmart appliance line, so the webinar will focus on that launch.",
+    "passage": {
+      "title": "Internal Email",
+      "subtitle": "Subject: Product Launch Webinar",
+      "body": "To: Regional Sales Team\nFrom: Daniel Cho\n\nHello everyone,\n\nWe will hold a 45-minute webinar on Wednesday at 3:00 p.m. to introduce the EcoSmart appliance line before its public release next week. During the session, the marketing department will review the product's key selling points and share the revised digital brochure.\n\nPlease send any questions to me by Tuesday noon so they can be addressed during the Q&A portion.\n\nBest,\nDaniel"
+    }
+  },
+  {
+    "id": "p7-004",
+    "part": "part7",
+    "groupId": "p7-launch-001",
+    "question": "What should team members do before Tuesday noon?",
+    "options": {
+      "A": "Register customers for the webinar",
+      "B": "Review the public brochure",
+      "C": "Submit questions to Daniel Cho",
+      "D": "Meet with the marketing department"
+    },
+    "correctAnswer": "C",
+    "explanation": "The final paragraph asks team members to send questions to Daniel by Tuesday noon so they can be covered during the webinar Q&A.",
+    "passage": {
+      "title": "Internal Email",
+      "subtitle": "Subject: Product Launch Webinar",
+      "body": "To: Regional Sales Team\nFrom: Daniel Cho\n\nHello everyone,\n\nWe will hold a 45-minute webinar on Wednesday at 3:00 p.m. to introduce the EcoSmart appliance line before its public release next week. During the session, the marketing department will review the product's key selling points and share the revised digital brochure.\n\nPlease send any questions to me by Tuesday noon so they can be addressed during the Q&A portion.\n\nBest,\nDaniel"
+    }
+  }
+]
