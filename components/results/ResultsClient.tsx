@@ -92,21 +92,21 @@ export function ResultsClient({ sessionId }: ResultsClientProps) {
         <div className="mt-6 flex flex-wrap gap-3">
           <Link
             href="/"
-            className="inline-flex items-center justify-center rounded-full border border-ink/10 bg-white px-5 py-3 text-sm font-semibold text-ink transition hover:border-ocean/30"
+            className="inline-flex w-full items-center justify-center rounded-full border border-ink/10 bg-white px-5 py-3 text-sm font-semibold text-ink transition hover:border-ocean/30 sm:w-auto"
           >
             Back to home
           </Link>
           {result.incorrectIds.length > 0 ? (
             <Link
               href={`/practice/${result.part}?mode=review&ids=${encodeURIComponent(toReviewQuery(result.incorrectIds))}`}
-              className="inline-flex items-center justify-center rounded-full bg-coral px-5 py-3 text-sm font-semibold text-white transition hover:bg-coral/90"
+              className="inline-flex w-full items-center justify-center rounded-full bg-coral px-5 py-3 text-sm font-semibold text-white transition hover:bg-coral/90 sm:w-auto"
             >
               Review incorrect questions
             </Link>
           ) : (
             <Link
               href={`/practice/${result.part}`}
-              className="inline-flex items-center justify-center rounded-full bg-coral px-5 py-3 text-sm font-semibold text-white transition hover:bg-coral/90"
+              className="inline-flex w-full items-center justify-center rounded-full bg-coral px-5 py-3 text-sm font-semibold text-white transition hover:bg-coral/90 sm:w-auto"
             >
               Practice this part again
             </Link>

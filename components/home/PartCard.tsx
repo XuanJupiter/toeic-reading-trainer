@@ -12,6 +12,7 @@ export function PartCard({ part, questionCount, selected, onSelect }: PartCardPr
     <button
       type="button"
       onClick={() => onSelect(part.id)}
+      aria-pressed={selected}
       className={`w-full rounded-[1.75rem] border p-6 text-left transition ${
         selected
           ? "border-ocean bg-white text-ink shadow-card"

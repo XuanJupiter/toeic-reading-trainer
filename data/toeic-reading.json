@@ -180,5 +180,323 @@
       "subtitle": "Subject: Product Launch Webinar",
       "body": "To: Regional Sales Team\nFrom: Daniel Cho\n\nHello everyone,\n\nWe will hold a 45-minute webinar on Wednesday at 3:00 p.m. to introduce the EcoSmart appliance line before its public release next week. During the session, the marketing department will review the product's key selling points and share the revised digital brochure.\n\nPlease send any questions to me by Tuesday noon so they can be addressed during the Q&A portion.\n\nBest,\nDaniel"
     }
+  },
+  {
+    "id": "p5-005",
+    "part": "part5",
+    "question": "By the time the auditors arrived, the finance team had already _____ the annual report.",
+    "options": {
+      "A": "completed",
+      "B": "complete",
+      "C": "completion",
+      "D": "completing"
+    },
+    "correctAnswer": "A",
+    "explanation": "The past perfect structure \"had already\" must be followed by a past participle, so \"completed\" is correct."
+  },
+  {
+    "id": "p5-006",
+    "part": "part5",
+    "question": "The conference room is unavailable this afternoon because it is being _____ for a client presentation.",
+    "options": {
+      "A": "prepare",
+      "B": "prepared",
+      "C": "preparation",
+      "D": "prepares"
+    },
+    "correctAnswer": "B",
+    "explanation": "The passive progressive form \"is being\" requires a past participle. \"Prepared\" fits the sentence."
+  },
+  {
+    "id": "p5-007",
+    "part": "part5",
+    "question": "Employees may park in the visitor lot only with prior _____ from building security.",
+    "options": {
+      "A": "permit",
+      "B": "permissible",
+      "C": "permission",
+      "D": "permissive"
+    },
+    "correctAnswer": "C",
+    "explanation": "The phrase \"with prior permission\" is the correct collocation. The sentence needs a noun after \"prior.\""
+  },
+  {
+    "id": "p5-008",
+    "part": "part5",
+    "question": "Our new supplier offers faster delivery and prices that are far more _____ than last year's.",
+    "options": {
+      "A": "compete",
+      "B": "competitive",
+      "C": "competitively",
+      "D": "competition"
+    },
+    "correctAnswer": "B",
+    "explanation": "After \"are far more,\" the sentence needs an adjective describing the prices. \"Competitive\" is correct."
+  },
+  {
+    "id": "p5-009",
+    "part": "part5",
+    "question": "Please direct any questions about the revised schedule to Ms. Han, who will respond as soon as she is _____.",
+    "options": {
+      "A": "availability",
+      "B": "available",
+      "C": "availably",
+      "D": "avail"
+    },
+    "correctAnswer": "B",
+    "explanation": "After \"is,\" the sentence needs an adjective. \"Available\" means ready to respond."
+  },
+  {
+    "id": "p5-010",
+    "part": "part5",
+    "question": "The museum gift shop saw a sharp increase in sales _____ the holiday weekend.",
+    "options": {
+      "A": "during",
+      "B": "among",
+      "C": "until",
+      "D": "beside"
+    },
+    "correctAnswer": "A",
+    "explanation": "\"During\" correctly indicates when the increase happened. The other options do not fit the time expression."
+  },
+  {
+    "id": "p6-004",
+    "part": "part6",
+    "groupId": "p6-workshop-001",
+    "question": "Which phrase best completes blank [2] in the announcement?",
+    "options": {
+      "A": "registered participants",
+      "B": "participant register",
+      "C": "registering participation",
+      "D": "participate registered"
+    },
+    "correctAnswer": "A",
+    "explanation": "The sentence needs a noun phrase referring to people who signed up. \"Registered participants\" is the natural expression.",
+    "passage": {
+      "title": "Training Workshop Announcement",
+      "body": "All customer service representatives are invited to next Thursday's workshop on handling priority accounts. Because seating is limited, please confirm your attendance by replying to this message no later than Tuesday afternoon. A follow-up email with the meeting room number will be sent to all [2].\n\nHuman Resources"
+    }
+  },
+  {
+    "id": "p6-005",
+    "part": "part6",
+    "groupId": "p6-shipping-001",
+    "question": "Which word best completes blank [1] in the update?",
+    "options": {
+      "A": "delay",
+      "B": "delays",
+      "C": "delayed",
+      "D": "delaying"
+    },
+    "correctAnswer": "A",
+    "explanation": "The article \"a short\" must be followed by a singular noun. \"Delay\" is the correct noun.",
+    "passage": {
+      "title": "Shipping Update",
+      "body": "Dear Customers,\n\nBecause of a temporary staff shortage at the distribution center, some orders may experience a short [1]. Most packages will still arrive within two business days of the original estimate. If your shipment is urgent, please contact our support team before 4:00 p.m. so we can review alternate delivery options.\n\nThank you for your understanding,\nFulfillment Team"
+    }
+  },
+  {
+    "id": "p6-006",
+    "part": "part6",
+    "groupId": "p6-shipping-001",
+    "question": "Which word best completes blank [2] in the update?",
+    "options": {
+      "A": "contact",
+      "B": "contacted",
+      "C": "contacting",
+      "D": "contacts"
+    },
+    "correctAnswer": "A",
+    "explanation": "After \"please,\" the sentence needs the base form of the verb. \"Contact\" is the correct choice.",
+    "passage": {
+      "title": "Shipping Update",
+      "body": "Dear Customers,\n\nBecause of a temporary staff shortage at the distribution center, some orders may experience a short delay. Most packages will still arrive within two business days of the original estimate. If your shipment is urgent, please [2] our support team before 4:00 p.m. so we can review alternate delivery options.\n\nThank you for your understanding,\nFulfillment Team"
+    }
+  },
+  {
+    "id": "p6-007",
+    "part": "part6",
+    "groupId": "p6-survey-001",
+    "question": "Which word best completes blank [1] in the invitation?",
+    "options": {
+      "A": "complete",
+      "B": "completed",
+      "C": "completes",
+      "D": "completion"
+    },
+    "correctAnswer": "A",
+    "explanation": "After \"please,\" the sentence requires a base verb. \"Complete\" fits the request.",
+    "passage": {
+      "title": "Customer Survey Invitation",
+      "body": "Thank you for attending the Spring Business Expo. To help us improve future events, please [1] the attached survey by Friday evening. Your responses will help the planning team decide which sessions and networking activities were most useful.\n\nEvent Coordination Office"
+    }
+  },
+  {
+    "id": "p6-008",
+    "part": "part6",
+    "groupId": "p6-survey-001",
+    "question": "Which word best completes blank [2] in the invitation?",
+    "options": {
+      "A": "valuably",
+      "B": "valued",
+      "C": "valuable",
+      "D": "value"
+    },
+    "correctAnswer": "C",
+    "explanation": "The sentence needs an adjective to describe \"feedback.\" \"Valuable\" is the correct adjective.",
+    "passage": {
+      "title": "Customer Survey Invitation",
+      "body": "Thank you for attending the Spring Business Expo. To help us improve future events, please complete the attached survey by Friday evening. Your [2] feedback will help the planning team decide which sessions and networking activities were most useful.\n\nEvent Coordination Office"
+    }
+  },
+  {
+    "id": "p6-009",
+    "part": "part6",
+    "groupId": "p6-maintenance-001",
+    "question": "Which word best completes blank [1] in the notice?",
+    "options": {
+      "A": "temporary",
+      "B": "temporarily",
+      "C": "temporariness",
+      "D": "more temporary"
+    },
+    "correctAnswer": "B",
+    "explanation": "The adverb \"temporarily\" modifies the adjective \"unavailable\" in the sentence.",
+    "passage": {
+      "title": "System Maintenance Notice",
+      "body": "Please be aware that the online booking system will be [1] unavailable between 1:00 a.m. and 3:00 a.m. on Sunday while routine maintenance is performed. Customers who need immediate assistance during that period may call the 24-hour hotline listed on the website.\n\nWeb Services Team"
+    }
+  },
+  {
+    "id": "p6-010",
+    "part": "part6",
+    "groupId": "p6-maintenance-001",
+    "question": "Which word best completes blank [2] in the notice?",
+    "options": {
+      "A": "resume",
+      "B": "resumed",
+      "C": "resuming",
+      "D": "resumption"
+    },
+    "correctAnswer": "A",
+    "explanation": "After the modal verb \"should,\" the sentence needs the base verb form. \"Resume\" is correct.",
+    "passage": {
+      "title": "System Maintenance Notice",
+      "body": "Please be aware that the online booking system will be temporarily unavailable between 1:00 a.m. and 3:00 a.m. on Sunday while routine maintenance is performed. All services should [2] normal operation shortly afterward.\n\nWeb Services Team"
+    }
+  },
+  {
+    "id": "p7-005",
+    "part": "part7",
+    "groupId": "p7-parking-001",
+    "question": "Why was this memo written?",
+    "options": {
+      "A": "To announce a temporary parking change",
+      "B": "To request volunteers for a weekend event",
+      "C": "To explain new payroll procedures",
+      "D": "To introduce a building manager"
+    },
+    "correctAnswer": "A",
+    "explanation": "The memo explains that the north parking deck will be closed temporarily and provides alternate parking instructions.",
+    "passage": {
+      "title": "Staff Memo",
+      "subtitle": "Subject: Parking Deck Maintenance",
+      "body": "To: All Staff\nFrom: Human Resources\n\nThe north parking deck will be closed for resurfacing from May 6 to May 8. Employees who normally park there should use the south lot and enter the building through the main lobby during that time. Temporary signs will be posted to guide visitors and staff. Parking access will return to normal on Thursday morning.\n\nThank you,\nHuman Resources"
+    }
+  },
+  {
+    "id": "p7-006",
+    "part": "part7",
+    "groupId": "p7-parking-001",
+    "question": "What are employees asked to do during the closure?",
+    "options": {
+      "A": "Work from home",
+      "B": "Park on a nearby street",
+      "C": "Use the south lot",
+      "D": "Arrive before 8:00 a.m."
+    },
+    "correctAnswer": "C",
+    "explanation": "The memo specifically tells employees who normally use the north deck to park in the south lot instead.",
+    "passage": {
+      "title": "Staff Memo",
+      "subtitle": "Subject: Parking Deck Maintenance",
+      "body": "To: All Staff\nFrom: Human Resources\n\nThe north parking deck will be closed for resurfacing from May 6 to May 8. Employees who normally park there should use the south lot and enter the building through the main lobby during that time. Temporary signs will be posted to guide visitors and staff. Parking access will return to normal on Thursday morning.\n\nThank you,\nHuman Resources"
+    }
+  },
+  {
+    "id": "p7-007",
+    "part": "part7",
+    "groupId": "p7-hotel-001",
+    "question": "What is included with the reservation?",
+    "options": {
+      "A": "A city tour",
+      "B": "Breakfast",
+      "C": "Free parking",
+      "D": "Laundry service"
+    },
+    "correctAnswer": "B",
+    "explanation": "The confirmation email states that breakfast is included with the hotel reservation.",
+    "passage": {
+      "title": "Reservation Confirmation",
+      "subtitle": "Harbor View Hotel",
+      "body": "Dear Ms. Lopez,\n\nThank you for reserving a deluxe room at Harbor View Hotel for June 14 to June 16. Breakfast is included, and our airport shuttle departs every hour from Terminal 2. If you would like to use the shuttle, please reply with your flight arrival time at least 24 hours before check-in. Please note that the fitness center will be closed on June 15 for equipment maintenance.\n\nWe look forward to your stay,\nGuest Services"
+    }
+  },
+  {
+    "id": "p7-008",
+    "part": "part7",
+    "groupId": "p7-hotel-001",
+    "question": "What should Ms. Lopez do if she wants to use the shuttle?",
+    "options": {
+      "A": "Call the hotel after checking in",
+      "B": "Pay an additional shuttle fee",
+      "C": "Reply with her arrival time in advance",
+      "D": "Go to Terminal 1 instead of Terminal 2"
+    },
+    "correctAnswer": "C",
+    "explanation": "The email asks guests who want the shuttle to reply with their flight arrival time at least 24 hours before check-in.",
+    "passage": {
+      "title": "Reservation Confirmation",
+      "subtitle": "Harbor View Hotel",
+      "body": "Dear Ms. Lopez,\n\nThank you for reserving a deluxe room at Harbor View Hotel for June 14 to June 16. Breakfast is included, and our airport shuttle departs every hour from Terminal 2. If you would like to use the shuttle, please reply with your flight arrival time at least 24 hours before check-in. Please note that the fitness center will be closed on June 15 for equipment maintenance.\n\nWe look forward to your stay,\nGuest Services"
+    }
+  },
+  {
+    "id": "p7-009",
+    "part": "part7",
+    "groupId": "p7-seminar-001",
+    "question": "What will be discussed during the seminar?",
+    "options": {
+      "A": "New employee benefits",
+      "B": "Folder naming standards",
+      "C": "Quarterly sales targets",
+      "D": "Travel reimbursement rules"
+    },
+    "correctAnswer": "B",
+    "explanation": "The invitation says the seminar will cover folder naming standards and document retention rules.",
+    "passage": {
+      "title": "Training Seminar Invitation",
+      "subtitle": "Subject: Digital Filing Seminar",
+      "body": "Hello Team,\n\nOur records management team will host a seminar on organizing digital files next Friday from 2:00 to 3:30 p.m. in Conference Room B. The session will cover folder naming standards and document retention rules. Please download the updated filing guide from the intranet before attending. Managers who cannot attend may request a recording afterward by emailing training@brightpath.com.\n\nRegards,\nRecords Management Team"
+    }
+  },
+  {
+    "id": "p7-010",
+    "part": "part7",
+    "groupId": "p7-seminar-001",
+    "question": "What are team members asked to do before the seminar?",
+    "options": {
+      "A": "Reserve Conference Room B",
+      "B": "Email a list of questions",
+      "C": "Download the updated filing guide",
+      "D": "Submit attendance reports to a manager"
+    },
+    "correctAnswer": "C",
+    "explanation": "The email instructs attendees to download the updated filing guide from the intranet before the seminar.",
+    "passage": {
+      "title": "Training Seminar Invitation",
+      "subtitle": "Subject: Digital Filing Seminar",
+      "body": "Hello Team,\n\nOur records management team will host a seminar on organizing digital files next Friday from 2:00 to 3:30 p.m. in Conference Room B. The session will cover folder naming standards and document retention rules. Please download the updated filing guide from the intranet before attending. Managers who cannot attend may request a recording afterward by emailing training@brightpath.com.\n\nRegards,\nRecords Management Team"
+    }
   }
 ]

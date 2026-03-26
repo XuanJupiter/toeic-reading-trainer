@@ -44,6 +44,7 @@ export function QuestionCard({
               key={option}
               type="button"
               onClick={() => onSelect(option)}
+              aria-pressed={active}
               className={`flex w-full items-start gap-4 rounded-[1.35rem] border px-4 py-4 text-left transition ${
                 active
                   ? "border-ocean bg-ocean text-white shadow-lg shadow-ocean/15"

@@ -1,11 +1,13 @@
 import { ResultsClient } from "@/components/results/ResultsClient";
 
 type ResultsPageProps = {
-  searchParams: {
+  searchParams: Promise<{
     session?: string;
-  };
+  }>;
 };
 
-export default function ResultsPage({ searchParams }: ResultsPageProps) {
-  return <ResultsClient sessionId={searchParams.session} />;
+export default async function ResultsPage({ searchParams }: ResultsPageProps) {
+  const resolvedSearchParams = await searchParams;
+
+  return <ResultsClient sessionId={resolvedSearchParams.session} />;
 }

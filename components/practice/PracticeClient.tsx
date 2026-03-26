@@ -136,7 +136,7 @@ export function PracticeClient({ part, mode, ids }: PracticeClientProps) {
   }
 
   return (
-    <main className="mx-auto max-w-6xl px-5 py-8 sm:px-6 lg:px-8">
+    <main className="mx-auto max-w-6xl px-5 py-8 pb-28 sm:px-6 sm:pb-8 lg:px-8">
       <section className="rounded-[2rem] border border-white/70 bg-paper/85 p-6 shadow-card backdrop-blur">
         <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_280px]">
           <div>
@@ -169,7 +169,7 @@ export function PracticeClient({ part, mode, ids }: PracticeClientProps) {
           </div>
         </div>
 
-        <div className="mt-6 flex gap-2 overflow-x-auto pb-1">
+        <div className="mt-6 flex gap-2 overflow-x-auto pb-1 snap-x snap-mandatory">
           {questions.map((question, index) => {
             const answered = Boolean(answers[question.id]);
             const active = index === currentIndex;
@@ -179,7 +179,7 @@ export function PracticeClient({ part, mode, ids }: PracticeClientProps) {
                 key={question.id}
                 type="button"
                 onClick={() => setCurrentIndex(index)}
-                className={`inline-flex h-10 min-w-10 items-center justify-center rounded-full border px-4 text-sm font-semibold transition ${
+                className={`inline-flex h-10 min-w-10 snap-start items-center justify-center rounded-full border px-4 text-sm font-semibold transition ${
                   active
                     ? "border-ocean bg-ocean text-white"
                     : answered
@@ -213,7 +213,7 @@ export function PracticeClient({ part, mode, ids }: PracticeClientProps) {
         ) : null}
       </section>
 
-      <section className="mt-6 rounded-[2rem] border border-white/70 bg-white/85 p-5 shadow-card backdrop-blur">
+      <section className="sticky bottom-3 z-20 mt-6 rounded-[2rem] border border-white/70 bg-white/90 p-5 shadow-card backdrop-blur sm:static">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div className="text-sm leading-6 text-slate">
             Use <span className="font-semibold text-ink">Previous</span> and{" "}
@@ -225,7 +225,7 @@ export function PracticeClient({ part, mode, ids }: PracticeClientProps) {
               type="button"
               onClick={() => setCurrentIndex((value) => Math.max(0, value - 1))}
               disabled={currentIndex === 0}
-              className="inline-flex items-center justify-center rounded-full border border-ink/10 bg-white px-5 py-3 text-sm font-semibold text-ink transition hover:border-ocean/30 disabled:cursor-not-allowed disabled:opacity-45"
+              className="inline-flex min-w-[7.25rem] flex-1 items-center justify-center rounded-full border border-ink/10 bg-white px-5 py-3 text-sm font-semibold text-ink transition hover:border-ocean/30 disabled:cursor-not-allowed disabled:opacity-45 sm:flex-none"
             >
               Previous
             </button>
@@ -233,14 +233,14 @@ export function PracticeClient({ part, mode, ids }: PracticeClientProps) {
               type="button"
               onClick={() => setCurrentIndex((value) => Math.min(questions.length - 1, value + 1))}
               disabled={currentIndex === questions.length - 1}
-              className="inline-flex items-center justify-center rounded-full border border-ink/10 bg-white px-5 py-3 text-sm font-semibold text-ink transition hover:border-ocean/30 disabled:cursor-not-allowed disabled:opacity-45"
+              className="inline-flex min-w-[7.25rem] flex-1 items-center justify-center rounded-full border border-ink/10 bg-white px-5 py-3 text-sm font-semibold text-ink transition hover:border-ocean/30 disabled:cursor-not-allowed disabled:opacity-45 sm:flex-none"
             >
               Next
             </button>
             <button
               type="button"
               onClick={handleSubmit}
-              className="inline-flex items-center justify-center rounded-full bg-ink px-5 py-3 text-sm font-semibold text-white transition hover:bg-ink/90"
+              className="inline-flex min-w-[10rem] flex-[1.2] items-center justify-center rounded-full bg-ink px-5 py-3 text-sm font-semibold text-white transition hover:bg-ink/90 sm:flex-none"
             >
               Submit practice
             </button>
